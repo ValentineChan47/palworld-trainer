@@ -1,0 +1,7 @@
+{
+  "package": "my-small-business-script-config",
+  "target": "My Small Business",
+  "version": "v3.6.5",
+  "arch": "x86_64",
+  "salt": "62a68c"
+}
