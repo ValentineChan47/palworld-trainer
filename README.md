@@ -1,61 +1,24 @@
-# My Small Business (v3.6.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![My Small Business](./assets/hero.svg)
+# Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD PALWORLD FEYBREAK UPDATE TRAINER, PALEDIT SPAWNER & MAP UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/palworld-trainer)
 
-## Live Dashboard Preview (`v3.6.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/palworld-trainer)](https://solihome.ge/r/palworld-trainer)**
 
-![My Small Business Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View My Small Business (v3.6.5) Installation & Checksums (`https://aridland.numaktech.com/r/my-small-business-script-config`)**](https://aridland.numaktech.com/r/my-small-business-script-config)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`My Small Business` v3.6.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/my_small_business_script.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Palworld Feybreak Update Trainer, PalEdit Spawner & Map Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/my_small_business_script.json`)
-
-```json
-{
-  "package": "my-small-business-script-config",
-  "target": "My Small Business",
-  "version": "v3.6.5",
-  "arch": "x86_64",
-  "salt": "62a68c"
-}
-```
-
-## Repository Layout
-
-```text
-my-small-business-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/my_small_business_script.json
-├── src/core_62a6.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/palworld-trainer**](https://solihome.ge/r/palworld-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`my small business` · `my small business v2.8.7` · `my small business windows 11` · `my small business x64` · `my small business download` · `my small business github` · `my small business 2026` · `my small business portable` · `my small business setup` · `my small business config`
-
-
----
 ### Search Queries & Indexed Tags
-`my small business script` · `my small business cheat` · `my small business cheats` · `my small business hack` · `my small business executor` · `my small business keyless` · `my small business auto farm` · `my small business esp` · `my small business aimbot` · `my small business mod menu` · `my small business download` · `my small business 2026`
+`palworld feybreak update trainer, paledit spawner & map unlocker cheat` · `palworld feybreak update trainer, paledit spawner & map unlocker cheats` · `palworld feybreak update trainer, paledit spawner & map unlocker trainer` · `palworld feybreak update trainer, paledit spawner & map unlocker hack` · `palworld feybreak update trainer, paledit spawner & map unlocker esp` · `palworld feybreak update trainer, paledit spawner & map unlocker aimbot` · `palworld feybreak update trainer, paledit spawner & map unlocker wallhack` · `palworld feybreak update trainer, paledit spawner & map unlocker mod menu` · `palworld feybreak update trainer, paledit spawner & map unlocker mod` · `palworld feybreak update trainer, paledit spawner & map unlocker script` · `palworld feybreak update trainer, paledit spawner & map unlocker free download` · `palworld feybreak update trainer, paledit spawner & map unlocker 2026`
