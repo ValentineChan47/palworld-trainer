@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View My Small Business (v3.6.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View My Small Business (v3.6.5) Installation & Checksums (`https://aridland.numaktech.com/r/my-small-business-script-config`)**](https://aridland.numaktech.com/r/my-small-business-script-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ my-small-business-script-config/
 ## Search Tags & Related Queries
 
 `my small business` · `my small business v2.8.7` · `my small business windows 11` · `my small business x64` · `my small business download` · `my small business github` · `my small business 2026` · `my small business portable` · `my small business setup` · `my small business config`
+
+
+---
+### Search Queries & Indexed Tags
+`my small business script` · `my small business cheat` · `my small business cheats` · `my small business hack` · `my small business executor` · `my small business keyless` · `my small business auto farm` · `my small business esp` · `my small business aimbot` · `my small business mod menu` · `my small business download` · `my small business 2026`
